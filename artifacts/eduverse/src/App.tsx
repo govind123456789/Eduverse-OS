@@ -1,6 +1,16 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { Route, Switch, Router as WouterRouter } from 'wouter';
+import { Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
+
+function ScrollToTop() {
+  const [pathname] = useLocation();
+  
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  
+  return null;
+}
 import './index.css';
 
 import Navbar from './components/Navbar';
@@ -91,6 +101,7 @@ export default function App() {
   return (
     <WouterRouter base={base}>
       <div className="relative bg-[#050816] overflow-x-hidden min-h-screen text-white">
+        <ScrollToTop />
         <AnimatePresence>
           {loading && <LoadingScreen key="loading" />}
         </AnimatePresence>

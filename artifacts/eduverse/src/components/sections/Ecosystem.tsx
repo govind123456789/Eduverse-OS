@@ -1,5 +1,6 @@
-import { useRef, useEffect } from 'react';
+import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useLocation } from 'wouter';
 import ParticleCanvas from '../ParticleCanvas';
 import cosmosImg from '../../assets/cosmos.jpg';
 
@@ -21,10 +22,11 @@ const connections = [
 
 export default function Ecosystem() {
   const ref = useRef(null);
+  const [, setLocation] = useLocation();
   const isInView = useInView(ref, { once: true, margin: "-10%" });
 
   return (
-    <section id="ecosystem" className="py-32 min-h-[100dvh] flex flex-col items-center justify-center relative overflow-hidden" ref={ref}>
+    <section id="ecosystem" className="py-20 md:py-32 min-h-[100dvh] flex flex-col items-center justify-center relative overflow-hidden" ref={ref}>
       
       {/* Dynamic Background Image */}
       <div 
@@ -43,7 +45,7 @@ export default function Ecosystem() {
         className="absolute inset-0 max-w-4xl mx-auto h-[60vh] top-[10vh] pointer-events-none"
       >
         {/* Render lines (approximated for visual effect using SVG) */}
-        <svg className="w-full h-full absolute inset-0">
+        <svg className="w-full h-full absolute inset-0 overflow-visible">
            {connections.map((c, i) => {
              const fromNode = nodes.find(n => n.id === c.from)!;
              const toNode = nodes.find(n => n.id === c.to)!;
@@ -67,14 +69,14 @@ export default function Ecosystem() {
             initial={{ opacity: 0, scale: 0 }}
             animate={isInView ? { opacity: 1, scale: 1 } : {}}
             transition={{ type: "spring", delay: 1.5 + i * 0.1 }}
-            className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-2"
+            className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1.5 md:gap-2"
             style={{ left: node.x, top: node.y }}
           >
-            <div 
-              className="w-4 h-4 rounded-full shadow-[0_0_20px_currentColor]"
-              style={{ backgroundColor: node.color, color: node.color }}
-            />
-            <span className="text-xs font-medium text-white/80 tracking-widest uppercase bg-black/50 px-2 py-1 rounded backdrop-blur-sm">
+              <div 
+                className="w-3 h-3 md:w-4 md:h-4 rounded-full"
+                style={{ backgroundColor: node.color, boxShadow: `0 0 20px ${node.color}` }}
+              />
+            <span className="text-[10px] md:text-xs font-medium text-white/80 tracking-widest uppercase bg-black/50 px-2 py-0.5 md:py-1 rounded backdrop-blur-sm">
               {node.label}
             </span>
           </motion.div>
@@ -82,32 +84,34 @@ export default function Ecosystem() {
       </motion.div>
 
       {/* Foreground Content */}
-      <div className="relative z-20 text-center px-6 mt-[50vh]">
+      <div className="relative z-20 text-center px-4 md:px-6 mt-[40vh] md:mt-[50vh] w-full">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 1, delay: 2.5 }}
         >
-          <h2 className="text-5xl md:text-8xl font-bold tracking-[0.1em] mb-4 gradient-text text-glow">
+          <h2 className="text-4xl sm:text-5xl md:text-8xl font-bold tracking-[0.1em] md:tracking-[0.1em] mb-4 gradient-text text-glow break-words">
             EDUVERSE
           </h2>
-          <p className="text-xl md:text-2xl text-slate-300 font-light mb-12 tracking-wide max-w-2xl mx-auto">
+          <p className="text-lg md:text-2xl text-slate-300 font-light mb-8 md:mb-12 tracking-wide max-w-2xl mx-auto">
             The Operating System for Modern Education.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center w-full sm:w-auto max-w-sm sm:max-w-none mx-auto">
             <motion.button 
+              onClick={() => setLocation('/demo')}
               whileHover={{ scale: 1.04, y: -2 }}
               whileTap={{ scale: 0.97 }}
-              className="px-10 py-4 rounded-full bg-violet-600 text-white font-medium text-lg glow-purple w-full sm:w-auto hover:bg-violet-500 transition-colors"
+              className="px-8 py-3.5 md:py-4 rounded-full bg-violet-600 text-white font-medium text-base md:text-lg glow-purple w-full sm:w-auto hover:bg-violet-500 transition-colors cursor-pointer"
             >
               Book a Demo
             </motion.button>
             
             <motion.button 
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               whileHover={{ scale: 1.04, y: -2 }}
               whileTap={{ scale: 0.97 }}
-              className="px-10 py-4 rounded-full glass border-white/20 text-white font-medium text-lg w-full sm:w-auto hover:bg-white/10 transition-colors"
+              className="px-8 py-3.5 md:py-4 rounded-full glass border-white/20 text-white font-medium text-base md:text-lg w-full sm:w-auto hover:bg-white/10 transition-colors cursor-pointer"
             >
               Explore Platform
             </motion.button>
