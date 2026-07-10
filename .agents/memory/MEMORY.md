@@ -1,0 +1,1 @@
+- [Recovering a wiped/deregistered artifact](artifact-recovery.md) — restore source from git history, then re-run createArtifact to regenerate registration/toml before overlaying old files.
