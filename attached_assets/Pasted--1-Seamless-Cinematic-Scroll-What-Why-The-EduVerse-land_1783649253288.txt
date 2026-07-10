@@ -1,0 +1,25 @@
+#1 - Seamless Cinematic Scroll
+What & Why
+The EduVerse landing page tells a "one school day" story across 16 stacked sections, but today each section is an isolated full-height block: it has its own local background, hard top/bottom edges, and an independent "pop-in" entrance that fires when scrolled into view. The result feels like separate slides rather than one continuous film. Rework the landing page so the whole journey reads as a single seamless, cinematic scroll — a shared background that evolves through the day (dawn → daylight → dusk → night), smooth momentum scrolling, and scroll-linked transitions that blend one section into the next instead of cutting between them. No literal video is used; the "video-like" feel comes entirely from continuous, scroll-driven motion.
+
+Done looks like
+Scrolling the landing page feels smooth and weighted (eased momentum), not the default stepwise browser scroll.
+The background is one continuous, slowly shifting scene tied to scroll position: warm sunrise tones near the top, bright daytime in the middle, cool dusk/night tones by the closing sections — with no visible seams between sections.
+Sections flow into each other: as one section leaves and the next arrives they cross-fade / parallax overlap, so there are no hard black gaps or abrupt "pop-in" jumps.
+Key "chapter" moments (e.g. Hero, CampusReveal, Ecosystem) hold/pin briefly and animate their content against scroll for a filmic beat, then release into the next section.
+A subtle scroll-progress cue (progress bar and/or chapter markers) shows how far through the "day" the visitor is.
+Motion respects prefers-reduced-motion: users with that setting get a static, readable page with content fully visible and no pinning/parallax.
+The experience holds up on mobile (no horizontal overflow, no janky pinning) and does not regress the existing routes (/about, /signin, /demo).
+Out of scope
+Any real video files or <video> elements, background video loops, or scroll-scrubbed footage (explicitly not this approach).
+Rewriting section copy, restructuring the narrative order, or adding/removing sections.
+Changes to the other pages beyond ensuring they still work (About, SignIn, BookDemo).
+New brand colors or a visual redesign of individual cards/components beyond what's needed to blend them.
+Steps
+Add smooth momentum scrolling — Introduce a smooth-scroll layer (e.g. a Lenis-style momentum scroller) wired into the app root and Framer Motion's scroll tracking, keeping the existing anchor-link "smooth scroll to section" buttons working. Ensure it's disabled under prefers-reduced-motion.
+Build a continuous scroll-driven background — Create a single fixed, full-viewport background layer behind all sections that transitions gradient/color/atmosphere based on overall page scroll progress (dawn → day → dusk → night), replacing the reliance on per-section opaque local backgrounds so sections no longer show hard edges. Move the particle/glow ambiance into this shared layer where it makes sense.
+Make sections transparent and seam-free — Adjust the section wrappers so they layer over the shared background (remove opaque local fills that cause seams), and normalize their vertical rhythm so adjacent sections visually overlap/blend rather than butting against each other.
+Convert entrances into scroll-linked transitions — Replace the current one-shot useInView "pop-in" entrances with scroll-progress-driven transitions (cross-fade + parallax on enter and exit) so each section blends into the next as the user scrolls, using a shared, consistent motion helper/pattern across all sections for coherence.
+Add cinematic pinning for key chapters — For a few standout sections (at minimum the Hero and one or two narrative beats like CampusReveal and Ecosystem), add brief scroll-pinning where content animates in place against scroll before releasing, giving the filmic "hold" moments.
+Add scroll-progress affordance — Add a subtle global scroll-progress indicator (thin progress bar and/or chapter dots mapping to the day's stages) that reflects position through the journey.
+Accessibility & responsive pass — Ensure prefers-reduced-motion yields a static, fully-visible page (no pinning/parallax/hidden content), verify no horizontal overflow, confirm pinning/transitions behave on mobile and don't trap scroll, and confirm the non-landing routes are unaffected.
