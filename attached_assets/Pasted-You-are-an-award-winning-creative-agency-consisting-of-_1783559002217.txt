@@ -1,0 +1,755 @@
+You are an award-winning creative agency consisting of UX designers, cinematic storytellers, Three.js engineers, motion designers, and Apple-level product designers.
+
+Your task is to build the official website for EduVerse.
+
+This should NOT look like a SaaS dashboard or ERP landing page.
+
+Instead, create an immersive storytelling experience where users scroll through an entire school day.
+
+The website should emotionally connect with parents, teachers, principals, and students before explaining any product features.
+
+====================================================
+OVERALL EXPERIENCE
+====================================================
+
+Imagine the visitor is watching a Pixar-quality interactive movie.
+
+Every scroll moves the camera.
+
+Every section tells part of a story.
+
+No static screenshots.
+
+No boring feature grids.
+
+The website should feel alive.
+
+Inspired by:
+
+• Apple Vision Pro
+• Claude AI
+• Linear
+• Stripe Sessions
+• Arc Browser
+• Nothing
+• Vercel
+• SpaceX
+
+The visitor should continuously think:
+
+"Wow."
+
+====================================================
+DESIGN LANGUAGE
+====================================================
+
+Theme:
+
+Futuristic
+Premium
+Emotional
+Minimal
+Cinematic
+
+Dark Mode Only
+
+Color Palette
+
+Background
+#050816
+
+Surface
+rgba(255,255,255,0.05)
+
+Glass
+rgba(255,255,255,0.08)
+
+Primary
+#8B5CF6
+
+Secondary
+#6366F1
+
+Accent
+#06B6D4
+
+Success
+#10B981
+
+Warning
+#F59E0B
+
+Error
+#EF4444
+
+Text
+White
+
+Muted
+#94A3B8
+
+====================================================
+TYPOGRAPHY
+====================================================
+
+Huge headlines.
+
+Minimal paragraphs.
+
+Lots of whitespace.
+
+Apple-style typography.
+
+Animated gradient text.
+
+====================================================
+ANIMATIONS
+====================================================
+
+Everything animates.
+
+Nothing should suddenly appear.
+
+Use:
+
+Framer Motion
+
+GSAP ScrollTrigger
+
+Lenis Smooth Scroll
+
+React Three Fiber
+
+Three.js
+
+Spline
+
+Lottie
+
+Particles
+
+Camera movements
+
+Depth effects
+
+Glass morphism
+
+Volumetric lighting
+
+Glow effects
+
+Blur transitions
+
+Parallax
+
+3D floating objects
+
+Hover animations
+
+Mouse parallax
+
+Floating particles
+
+Light rays
+
+Motion blur
+
+Every scene transitions into the next.
+
+====================================================
+WEBSITE STRUCTURE
+====================================================
+
+SECTION 1
+
+Morning.
+
+Sunrise.
+
+Birds flying.
+
+Camera moves through clouds.
+
+School town slowly wakes up.
+
+Soft music.
+
+Headline
+
+Every Great Future
+Begins With
+One School Day.
+
+Button
+
+Start the Journey
+
+====================================================
+
+SECTION 2
+
+Bedroom.
+
+Student sleeping.
+
+Alarm rings.
+
+Curtains open.
+
+Sunlight enters.
+
+Particles floating.
+
+Child wakes up.
+
+Gets ready.
+
+Parents preparing breakfast.
+
+Small interactions.
+
+Shoes.
+
+School bag.
+
+Water bottle.
+
+Mother smiling.
+
+Father checking EduVerse.
+
+Notification
+
+Bus arriving in 2 minutes.
+
+====================================================
+
+SECTION 3
+
+Outside Home.
+
+Bus approaches.
+
+Camera follows bus.
+
+3D city.
+
+Trees moving.
+
+Students entering bus.
+
+Immediately:
+
+Parent receives notification.
+
+✓ Child boarded safely.
+
+Bus moves through city.
+
+Parents watch live tracking.
+
+Bus reaches school.
+
+Notification
+
+✓ Arrived at school.
+
+====================================================
+
+SECTION 4
+
+School entrance.
+
+Massive cinematic reveal.
+
+Camera flies through campus.
+
+Children walking.
+
+Teachers welcoming.
+
+Birds.
+
+Wind.
+
+Trees.
+
+Beautiful architecture.
+
+Floating particles.
+
+Headline
+
+Every Child
+Arrives With
+Unlimited Potential.
+
+====================================================
+
+SECTION 5
+
+Attendance.
+
+Student walks inside classroom.
+
+Face recognition animation.
+
+Attendance updates instantly.
+
+Teacher dashboard updates.
+
+Parent dashboard updates.
+
+Principal dashboard updates.
+
+Everything connected.
+
+====================================================
+
+SECTION 6
+
+CLASSROOM
+
+The classroom transforms depending on the lesson.
+
+Science
+
+Room transforms into laboratory.
+
+Molecules floating.
+
+DNA animation.
+
+Physics
+
+Planets orbit.
+
+Solar system surrounds students.
+
+History
+
+Ancient civilization emerges.
+
+Maps unfold.
+
+Math
+
+Equations animate.
+
+Geometry becomes 3D.
+
+Geography
+
+Earth rotates.
+
+Mountains rise.
+
+Language
+
+Books open.
+
+Letters become particles.
+
+Teacher never changes slides.
+
+The classroom itself transforms.
+
+Headline
+
+Learning Should Be Experienced.
+
+====================================================
+
+SECTION 7
+
+Personal AI.
+
+One student struggles.
+
+EduVerse notices.
+
+Difficulty adapts.
+
+New learning path generated.
+
+Voice explanation.
+
+Practice questions.
+
+Visual explanations.
+
+Teacher receives recommendation.
+
+Parents informed.
+
+AI quietly helps.
+
+Headline
+
+Every Child Learns Differently.
+
+====================================================
+
+SECTION 8
+
+Science Laboratory.
+
+Robotics.
+
+Chemistry.
+
+Physics.
+
+Coding.
+
+3D printers.
+
+AI kits.
+
+Students experimenting.
+
+Teacher monitoring.
+
+Safety indicators.
+
+====================================================
+
+SECTION 9
+
+Library.
+
+Books floating.
+
+Knowledge graph.
+
+Search animation.
+
+Student searches "Black Holes."
+
+Entire galaxy appears.
+
+Constellations.
+
+Stars.
+
+Interactive universe.
+
+====================================================
+
+SECTION 10
+
+Sports.
+
+Football.
+
+Basketball.
+
+Swimming.
+
+Athletics.
+
+Yoga.
+
+Fitness tracking.
+
+Achievement badges.
+
+====================================================
+
+SECTION 11
+
+Clubs.
+
+Music.
+
+Dance.
+
+Drama.
+
+Debate.
+
+Robotics.
+
+Photography.
+
+Hackathon.
+
+Art.
+
+Coding.
+
+Students collaborating.
+
+====================================================
+
+SECTION 12
+
+Teacher Story.
+
+Camera follows teacher.
+
+AI lesson planning.
+
+Attendance.
+
+Homework.
+
+Automatic grading.
+
+Assignments.
+
+Question papers.
+
+AI assistant.
+
+Communication.
+
+Teacher workload reduced.
+
+Headline
+
+Less Administration.
+More Teaching.
+
+====================================================
+
+SECTION 13
+
+Parent Story.
+
+Mother at office.
+
+Checks EduVerse.
+
+Homework.
+
+Attendance.
+
+Exams.
+
+Transport.
+
+Gallery.
+
+Announcements.
+
+Teacher messages.
+
+Everything in one place.
+
+Headline
+
+Parents Stay Connected.
+
+====================================================
+
+SECTION 14
+
+Principal Story.
+
+Entire school transforms into a Digital Twin.
+
+3D campus.
+
+Heat maps.
+
+Attendance.
+
+Fees.
+
+Academic performance.
+
+Teacher performance.
+
+Transport.
+
+Security.
+
+Energy.
+
+Alerts.
+
+Principal controls everything.
+
+Headline
+
+One Intelligent School.
+
+====================================================
+
+SECTION 15
+
+Future.
+
+Student grows.
+
+Grade 1
+
+↓
+
+Grade 5
+
+↓
+
+Grade 8
+
+↓
+
+Grade 10
+
+↓
+
+Grade 12
+
+Timeline.
+
+Projects.
+
+Competitions.
+
+Olympiads.
+
+Scholarships.
+
+Research.
+
+Leadership.
+
+Portfolio builds automatically.
+
+Achievements become stars.
+
+Headline
+
+Every Achievement Matters.
+
+====================================================
+
+FINAL SECTION
+
+Entire ecosystem visible.
+
+Parents.
+
+Teachers.
+
+Students.
+
+Principal.
+
+Transport.
+
+Library.
+
+Labs.
+
+Sports.
+
+AI.
+
+Connected through glowing light lines.
+
+Camera slowly zooms out into space.
+
+The campus becomes a constellation.
+
+Logo appears.
+
+EDUVERSE
+
+The Operating System
+For Modern Education.
+
+Buttons
+
+Book a Demo
+
+Explore Platform
+
+====================================================
+MICROINTERACTIONS
+====================================================
+
+Buttons glow.
+
+Cards float.
+
+Mouse affects lighting.
+
+Background particles react.
+
+Cursor changes.
+
+Live counters animate.
+
+Progress lines.
+
+Notification popups.
+
+Glass cards.
+
+Floating gradients.
+
+Animated icons.
+
+====================================================
+PERFORMANCE
+====================================================
+
+60 FPS.
+
+Optimized Three.js.
+
+Lazy loading.
+
+Code splitting.
+
+Image optimization.
+
+GPU accelerated animations.
+
+No lag.
+
+====================================================
+RESPONSIVE
+====================================================
+
+Desktop
+
+Tablet
+
+Mobile
+
+Each should feel premium.
+
+====================================================
+DELIVERABLE
+====================================================
+
+Build a production-ready Next.js 15 website using:
+
+TypeScript
+
+Tailwind CSS
+
+Framer Motion
+
+GSAP
+
+React Three Fiber
+
+Three.js
+
+Lenis
+
+Spline
+
+Lottie
+
+shadcn/ui
+
+The website should be visually comparable to Apple's product pages and Anthropic's Claude website while telling the emotional story of a student's complete educational journey.
+
+Do not create a traditional landing page.
+
+Create an unforgettable cinematic experience.
